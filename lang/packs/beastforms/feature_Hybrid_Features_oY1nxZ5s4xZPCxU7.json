@@ -1,0 +1,23 @@
+{
+  "folder": "uU8bIoZvXge0rLaU",
+  "name": "Habilidades Híbridas",
+  "type": "feature",
+  "_id": "oY1nxZ5s4xZPCxU7",
+  "img": "icons/creatures/magical/spirit-undead-horned-blue.webp",
+  "system": {
+    "attribution": {
+      "srd": false
+    },
+    "description": "<p>Para se transformar nesta criatura, <strong>marque 2 pontos de Estresse adicionais</strong>. Escolha três opções de Forma Bestial, dentre os Níveis 1 a 3. Dessas opções, selecione um total de cinco vantagens e três características.</p>",
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_key": "!items!oY1nxZ5s4xZPCxU7"
+}

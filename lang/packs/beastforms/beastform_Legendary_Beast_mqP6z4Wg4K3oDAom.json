@@ -16,7 +16,7 @@
     },
     "mainTrait": "agility",
     "advantageOn": {},
-    "features": [],
+    "features": ["Compendium.daggerheart.beastforms.Item.QC0K4S4x3cV3pCrW"],
     "evolved": {
       "mainTraitBonus": 1,
       "maximumTier": 1,
@@ -29,7 +29,7 @@
       "advantages": 2,
       "features": 2
     },
-    "examples": "",
+    "examples": "Opções de Nível 1 aprimoradas",
     "attribution": {
       "source": "Daggerheart Livro Básico",
       "page": null,

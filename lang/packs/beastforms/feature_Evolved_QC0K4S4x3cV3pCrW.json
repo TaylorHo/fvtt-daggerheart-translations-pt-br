@@ -1,0 +1,23 @@
+{
+  "folder": "uU8bIoZvXge0rLaU",
+  "name": "Evoluído",
+  "type": "feature",
+  "_id": "QC0K4S4x3cV3pCrW",
+  "img": "icons/creatures/magical/humanoid-giant-forest-blue.webp",
+  "system": {
+    "attribution": {
+      "srd": false
+    },
+    "description": "<p>Escolha uma opção de Forma Bestial de Nível 1 e torne-se uma versão maior e mais poderosa dessa criatura. Enquanto estiver nessa forma, você mantém todos os traços e características da forma original e recebe os seguintes bônus:</p><ul><li><p>Um bônus de +6 em rolagens de dano</p></li><li><p>Um bônus de +1 no atributo utilizado por esta forma</p></li><li><p>Um bônus de +2 em Evasão</p></li></ul>",
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_key": "!items!QC0K4S4x3cV3pCrW"
+}

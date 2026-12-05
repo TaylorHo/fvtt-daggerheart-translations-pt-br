@@ -1,0 +1,23 @@
+{
+  "folder": "uU8bIoZvXge0rLaU",
+  "name": "Habilidades Híbridas",
+  "type": "feature",
+  "_id": "iT32YnMZVl0RjBMm",
+  "img": "icons/creatures/magical/humanoid-silhouette-glowing-pink.webp",
+  "system": {
+    "attribution": {
+      "srd": false
+    },
+    "description": "<p>Para se transformar nesta criatura, <strong>marque um Estresse adicional</strong>. Escolha duas opções de Forma Bestial quaisquer, dos Níveis 1 a 2. Dessas opções, selecione um total de quatro vantagens e duas características.</p>",
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_key": "!items!iT32YnMZVl0RjBMm"
+}

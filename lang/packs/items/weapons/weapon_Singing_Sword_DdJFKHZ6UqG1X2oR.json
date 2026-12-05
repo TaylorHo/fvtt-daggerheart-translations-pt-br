@@ -6,7 +6,7 @@
   "img": "icons/weapons/swords/shortsword-broad-engraved.webp",
   "system": {
     "attribution": {
-      "source": "Daggerheart Livro Básico",
+      "source": "Daggerheart: Esperança e Medo",
       "page": null,
       "artist": "",
       "srd": true
@@ -117,9 +117,7 @@
       },
       "damage": {
         "main": {
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "value": {
             "multiplier": "prof",
             "dice": "d8",
@@ -182,9 +180,7 @@
       "bolstering": {
         "value": "bolstering",
         "effectIds": [],
-        "actionIds": [
-          "tD3OR33TwHpqDyGy"
-        ],
+        "actionIds": ["tD3OR33TwHpqDyGy"],
         "config": {}
       }
     }

@@ -4,14 +4,14 @@
   "type": "feature",
   "img": "icons/tools/instruments/harp-yellow-teal.webp",
   "system": {
-    "description": "<p>Você pode tocar três tipos diferentes de canções, uma vez cada por descanso longo; descreva como você se apresenta para os outros para ganhar o benefício listado:</p><ul><li><p><strong>Canção Relaxante:</strong> Você e todos os aliados em alcance Próximo limpam 1 Ponto de Vida.</p></li><li><p><strong>Canção Épica:</strong> Deixe um alvo em alcance Próximo temporariamente Vulnerável.</p></li><li><p><strong>Canção de Partir o Coração:</strong> Você e todos os aliados em alcance Próximo ganham 1 de Esperança.</p></li></ul>",
+    "description": "<p>Descreva como você se apresenta para os outros. Você pode tocar cada música uma vez a cada descanso longo:</p><ul><li><p><strong>Canção Relaxante:</strong> Você e todos os aliados em alcance Próximo limpam 1 Ponto de Vida.</p></li><li><p><strong>Canção Épica:</strong> Deixe um alvo em alcance Próximo temporariamente <em>Vulnerável</em>.</p></li><li><p><strong>Canção de Partir o Coração:</strong> Você e todos os aliados em alcance Próximo ganham 1 de Esperança.</p></li></ul>",
     "resource": null,
     "actions": {
       "xvs7ZKm93AlnZD3F": {
         "type": "healing",
         "_id": "xvs7ZKm93AlnZD3F",
         "systemPath": "actions",
-        "description": "<p><strong>Você e todos os aliados</strong> em alcance <strong>Próximo</strong> <strong>limpam 1 Ponto de Vida</strong>.</p>",
+        "description": "<p>Você e todos os aliados em alcance Próximo limpam 1 Ponto de Vida.</p>",
         "chatDisplay": true,
         "actionType": "action",
         "cost": [],
@@ -78,7 +78,7 @@
         "type": "effect",
         "_id": "nvfJ8rOx8baI6POZ",
         "systemPath": "actions",
-        "description": "<p>Deixe <strong>um alvo</strong> em alcance <strong>Próximo</strong> temporariamente <strong>Vulnerável</strong>.</p>",
+        "description": "<p>Deixe um alvo em alcance Próximo temporariamente Vulnerável.</p>",
         "chatDisplay": true,
         "actionType": "action",
         "cost": [],
@@ -112,7 +112,7 @@
         "type": "healing",
         "_id": "QTTgKnhpNE2XHz4u",
         "systemPath": "actions",
-        "description": "<p><strong>Você e todos os aliados</strong> em alcance <strong>Próximo</strong> <strong>ganham 1 de Esperança</strong>.</p>",
+        "description": "<p>Você e todos os aliados em alcance Próximo ganham 1 de Esperança.</p>",
         "chatDisplay": true,
         "actionType": "action",
         "cost": [],
@@ -214,9 +214,7 @@
       },
       "description": "<p>Deixe um alvo em alcance Próximo temporariamente Vulnerável.</p>",
       "tint": "#ffffff",
-      "statuses": [
-        "vulnerable"
-      ],
+      "statuses": ["vulnerable"],
       "sort": 0,
       "flags": {},
       "_stats": {

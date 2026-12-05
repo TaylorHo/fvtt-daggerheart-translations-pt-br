@@ -3772,7 +3772,12 @@
                 "spellcastTrait": "Atributo de Conjuração",
                 "foundationFeatures": "Recursos de base",
                 "specializationFeature": "Recurso de especialização",
-                "masteryFeature": "Recurso de domínio"
+                "masteryFeature": "Recurso de domínio",
+                "rank": {
+                    "foundation": "Fundação",
+                    "specialization": "Especialização",
+                    "mastery": "Maestria"
+                }
             },
             "Transformation": {
                 "featuresLabel": "Recursos de transformação"
@@ -4467,7 +4472,8 @@
                 "reloadRequired": "A {weapon} deve ser recarregada para ser usada!",
                 "partnerRequired": "Um parceiro deve ser designado para usar esta ação.",
                 "actorMissing": "O ator {actorName} não pôde sofrer dano porque não existe mais",
-                "outdatedModules": "Alguns de seus módulos são incompatíveis e causarão problemas no sistema. Desative os seguintes módulos: {modules}"
+                "outdatedModules": "Alguns de seus módulos são incompatíveis e causarão problemas no sistema. Desative os seguintes módulos: {modules}",
+                "damageReductionDialogOpened": "A janela de Redução de Dano foi aberta para {user}"
             },
             "Progress": {
                 "migrationLabel": "Realizando migração de sistema. Aguarde e não feche o Foundry."

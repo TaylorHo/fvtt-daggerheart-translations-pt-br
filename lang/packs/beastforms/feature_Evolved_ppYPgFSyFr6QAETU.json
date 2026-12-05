@@ -1,0 +1,23 @@
+{
+  "folder": "uU8bIoZvXge0rLaU",
+  "name": "Evoluído",
+  "type": "feature",
+  "_id": "ppYPgFSyFr6QAETU",
+  "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+  "system": {
+    "attribution": {
+      "srd": false
+    },
+    "description": "<p>Escolha uma opção de Forma Bestial de Nível 1 ou Nível 2 e torne-se uma versão maior e mais poderosa dessa criatura. Enquanto estiver nessa forma, você mantém todos os traços e características da forma original e recebe os seguintes bônus:</p><ul><li><p>Um bônus de +9 em rolagens de dano</p></li><li><p>Um bônus de +2 no atributo utilizado por esta forma</p></li><li><p>Um bônus de +3 em Evasão</p></li><li><p>Seu dado de dano aumenta em um passo (um d6 vira um d8, um d8 vira um d10, etc.)</p></li></ul>",
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "granter": null,
+    "featureForm": "passive",
+    "actorResources": []
+  },
+  "effects": [],
+  "sort": 0,
+  "flags": {},
+  "_key": "!items!ppYPgFSyFr6QAETU"
+}

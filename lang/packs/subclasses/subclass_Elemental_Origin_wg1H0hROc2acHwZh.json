@@ -5,7 +5,7 @@
   "_id": "wg1H0hROc2acHwZh",
   "img": "icons/magic/water/orb-water-ice-pink.webp",
   "system": {
-    "description": "<p>Escolha Origem Elemental se quiser canalizar magia bruta para</p><p>assumir a forma de um elemento específico</p>",
+    "description": "<p>Escolha Origem Elemental se quiser canalizar magia bruta para assumir a forma de um elemento específico.</p>",
     "spellcastingTrait": "instinct",
     "features": [
       {

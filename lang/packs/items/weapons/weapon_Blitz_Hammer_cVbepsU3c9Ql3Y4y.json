@@ -6,7 +6,7 @@
   "img": "icons/weapons/hammers/hammer-drilling-spiked.webp",
   "system": {
     "attribution": {
-      "source": "Daggerheart Livro Básico",
+      "source": "Daggerheart: Esperança e Medo",
       "page": null,
       "artist": "",
       "srd": true
@@ -93,9 +93,7 @@
       },
       "damage": {
         "main": {
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "value": {
             "multiplier": "prof",
             "dice": "d10",
@@ -157,12 +155,8 @@
     "itemFeatures": {
       "accelerator": {
         "value": "accelerator",
-        "effectIds": [
-          "pAY6jFShsLHNjnRg"
-        ],
-        "actionIds": [
-          "1KG5ZPmXmH5X7GVe"
-        ],
+        "effectIds": ["pAY6jFShsLHNjnRg"],
+        "actionIds": ["1KG5ZPmXmH5X7GVe"],
         "config": {}
       }
     }

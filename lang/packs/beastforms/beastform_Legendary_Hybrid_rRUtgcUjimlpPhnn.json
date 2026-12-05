@@ -16,7 +16,7 @@
     },
     "mainTrait": "strength",
     "advantageOn": {},
-    "features": [],
+    "features": ["Compendium.daggerheart.beastforms.Item.iT32YnMZVl0RjBMm"],
     "evolved": {
       "mainTraitBonus": 0,
       "damageBonus": 0,
@@ -29,7 +29,7 @@
       "features": 2,
       "maximumTier": 2
     },
-    "examples": "",
+    "examples": "Grifo, esfinge, etc.",
     "attribution": {
       "source": "Daggerheart Livro Básico",
       "page": null,
@@ -77,9 +77,7 @@
             "phase": "initial",
             "value": {
               "name": "DAGGERHEART.ITEMS.Beastform.attackName",
-              "damageTypes": [
-                "physical"
-              ],
+              "damageTypes": ["physical"],
               "attackRange": "melee",
               "trait": "strength",
               "damageFormula": "@profd10 + 8",

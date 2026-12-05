@@ -50,9 +50,7 @@
       },
       "damage": {
         "main": {
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "value": {
             "multiplier": "prof",
             "dice": "d4",
@@ -114,9 +112,7 @@
     "itemFeatures": {
       "padded": {
         "value": "padded",
-        "effectIds": [
-          "CxilXxOVfmo18wTL"
-        ],
+        "effectIds": ["CxilXxOVfmo18wTL"],
         "actionIds": [],
         "config": {}
       }
@@ -132,13 +128,13 @@
           {
             "key": "system.damageThresholds.major",
             "type": "add",
-            "value": "1 + @system.tier",
+            "value": "1 + @item.tier",
             "phase": "initial"
           },
           {
             "key": "system.damageThresholds.severe",
             "type": "add",
-            "value": "1 + @system.tier",
+            "value": "1 + @item.tier",
             "phase": "initial"
           }
         ],

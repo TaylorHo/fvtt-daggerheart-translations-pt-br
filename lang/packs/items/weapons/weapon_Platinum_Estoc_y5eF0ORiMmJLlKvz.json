@@ -6,7 +6,7 @@
   "img": "icons/weapons/swords/greatsword-guard.webp",
   "system": {
     "attribution": {
-      "source": "Daggerheart Livro Básico",
+      "source": "Daggerheart: Esperança e Medo",
       "page": null,
       "artist": "",
       "srd": true
@@ -50,9 +50,7 @@
       },
       "damage": {
         "main": {
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "value": {
             "multiplier": "prof",
             "dice": "d8",

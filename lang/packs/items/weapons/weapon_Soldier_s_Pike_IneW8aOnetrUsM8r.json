@@ -6,7 +6,7 @@
   "img": "icons/weapons/polearms/spear-hooked-spike.webp",
   "system": {
     "attribution": {
-      "source": "Daggerheart Livro Básico",
+      "source": "Daggerheart: Esperança e Medo",
       "page": null,
       "artist": "",
       "srd": true
@@ -111,9 +111,7 @@
       },
       "damage": {
         "main": {
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "value": {
             "multiplier": "prof",
             "dice": "d10",
@@ -176,9 +174,7 @@
       "braced": {
         "value": "braced",
         "effectIds": [],
-        "actionIds": [
-          "Y5HGiYOQ5Nd3W4zo"
-        ],
+        "actionIds": ["Y5HGiYOQ5Nd3W4zo"],
         "config": {}
       }
     }
