@@ -149,7 +149,7 @@
             "type": "healing",
             "_id": "TRSiqdwc1mYTHv4d",
             "systemPath": "actions",
-            "description": "<p>Os emboscadores se revelam ao grupo, você ganha 2 de Medo e o destaque passa imediatamente para um dos adversários emboscadores.</p><section class=\"secret\" id=\"secret-HTrPBtn99ANW7ON7\"><p><em>O que os emboscadores querem do grupo? Como suas táticas na emboscada refletem isso?</em></p></section>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
