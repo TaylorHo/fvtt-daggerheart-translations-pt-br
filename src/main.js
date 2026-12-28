@@ -1,4 +1,4 @@
-const MODULE_ID = "daggerheart-translations-pt-br";
+const MODULE_ID = "fvtt-daggerheart-translations-pt-br";
 
 Hooks.once("setup", async () => {
   try {
