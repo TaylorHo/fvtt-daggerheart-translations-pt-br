@@ -4,11 +4,8 @@
   "type": "class",
   "img": "icons/tools/instruments/harp-red.webp",
   "system": {
-    "description": "<p>Bardos são as pessoas mais carismáticas de todos os reinos. Membros desta classe são mestres em cativar e se especializam em diversos tipos de performance, como cantar, tocar instrumentos musicais, tecer histórias ou contar piadas. Seja se apresentando para uma plateia ou falando com um indivíduo, bardos prosperam em situações sociais. Membros desta profissão se unem e treinam em escolas ou guildas, mas uma corrente de egocentrismo percorre aqueles de persuasão bárdica. Embora possam ser a classe mais propensa a unir as pessoas, um bardo de mau humor pode destruir um grupo com a mesma facilidade.</p>",
-    "domains": [
-      "grace",
-      "codex"
-    ],
+    "description": "<p>Como bardo, você sabe como fazer as pessoas falarem, atrair a atenção para si mesmo e usar palavras ou música para influenciar o mundo ao seu redor.</p>",
+    "domains": ["grace", "codex"],
     "classItems": [],
     "hitPoints": 5,
     "evasion": 10,

@@ -19,7 +19,60 @@
     "featureForm": "passive",
     "actorResources": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Devoto",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.rules.variables.sparingTouch",
+            "type": "add",
+            "value": 1,
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "duration": {
+          "description": "",
+          "type": ""
+        },
+        "conditionals": [],
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "Zdtc4AZ5Kl85Lps1",
+      "img": "icons/magic/holy/prayer-hands-glowing-yellow-white.webp",
+      "disabled": false,
+      "start": {
+        "time": 0,
+        "combat": null,
+        "combatant": null,
+        "initiative": null,
+        "round": null,
+        "turn": null
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>Ao rolar seus Dados de Prece, você pode rolar um dado adicional e descartar o menor resultado. Além disso, pode usar sua habilidade \"Toque Poupador\" duas vezes, em vez de uma vez por descanso longo.</p>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null
+      },
+      "_key": "!items.effects!J3A7ycmj65hlhWnI.Zdtc4AZ5Kl85Lps1"
+    }
+  ],
   "sort": 0,
   "flags": {},
   "_key": "!items!J3A7ycmj65hlhWnI"

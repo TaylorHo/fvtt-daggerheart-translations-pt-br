@@ -5,7 +5,7 @@
   "_id": "UFR67BUOhNGLFyg9",
   "img": "icons/magic/defensive/shield-barrier-flaming-diamond-teal.webp",
   "system": {
-    "description": "<p><strong>Marque 1 Fadiga</strong> para se retrair no seu casco. Enquanto estiver no casco, você tem resistência a dano físico, tem desvantagem em jogadas de ação e não pode se mover.<br><br>(Ao marcar, ative manualmente o efeito Retrair como Ativo na aba de efeitos e marque desvantagem ao fazer qualquer jogada de ação. Desative manualmente o efeito Retrair, deixando-o Inativo na aba de efeitos, quando não estiver mais retraído no casco.)</p>",
+    "description": "<p><strong>Marque 1 Fadiga</strong> para se retrair no seu casco. Enquanto estiver no casco, você tem resistência a dano físico, tem desvantagem em jogadas de ação e não pode se mover.</p><section id=\"secret-iOErHYQ7UGZjUUfo\" class=\"secret\"><p>Ao marcar, ative manualmente o efeito Retrair como Ativo na aba de efeitos e marque desvantagem ao fazer qualquer jogada de ação. Desative manualmente o efeito Retrair, deixando-o Inativo na aba de efeitos, quando não estiver mais retraído no casco.</p></section>",
     "resource": null,
     "actions": {
       "HfiAg14hrYt7Yvnj": {

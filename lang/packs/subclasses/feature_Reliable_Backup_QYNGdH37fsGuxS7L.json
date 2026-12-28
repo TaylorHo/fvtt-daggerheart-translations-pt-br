@@ -19,7 +19,60 @@
     "featureForm": "passive",
     "actorResources": []
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Reforço Confiável",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.rules.variables.contactsEverywhere",
+            "type": "add",
+            "value": 2,
+            "priority": null,
+            "phase": "initial"
+          }
+        ],
+        "duration": {
+          "description": "",
+          "type": ""
+        },
+        "conditionals": [],
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "LhnCXPoCo8QNpFE0",
+      "img": "icons/magic/control/energy-stream-link-white.webp",
+      "disabled": false,
+      "start": {
+        "time": 0,
+        "combat": null,
+        "combatant": null,
+        "initiative": null,
+        "round": null,
+        "turn": null
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "<p>Você pode usar o recurso \"Contatos por Toda Parte\" três vezes por sessão. As seguintes opções foram adicionadas à lista de benefícios que você pode escolher ao utilizar esse recurso:</p><ul><li><p>Ao sofrer dano (marcar 1 ou mais Pontos de Vida), seus contatos podem surgir rapidamente para protegê-lo, reduzindo em 1 a quantidade de Pontos de Vida marcados.</p></li><li><p>Ao realizar um Teste de Presença durante uma conversa, seus contatos oferecem apoio. Você pode rolar um d20 como seu Dado de Esperança.</p></li></ul>",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null
+      },
+      "_key": "!items.effects!QYNGdH37fsGuxS7L.LhnCXPoCo8QNpFE0"
+    }
+  ],
   "sort": 0,
   "flags": {},
   "_key": "!items!QYNGdH37fsGuxS7L"

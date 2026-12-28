@@ -86,20 +86,30 @@
         "range": "self",
         "img": "icons/magic/nature/thorns-hand-glow-green.webp"
       },
-      "IVAyyVf8gqFWB7bP": {
-        "type": "effect",
-        "_id": "IVAyyVf8gqFWB7bP",
+      "Ar5hrLCzuOQSFuU0": {
+        "type": "attack",
+        "damage": {
+          "main": null,
+          "resources": {}
+        },
+        "_id": "Ar5hrLCzuOQSFuU0",
         "systemPath": "actions",
-        "description": "<p>Quando você sofre dano, pode gastar qualquer quantidade de fichas para rolar essa quantidade de <strong>d6</strong>. Some os resultados e reduza o dano recebido por esse valor. Se você estiver dentro do alcance Corpo a Corpo do atacante, cause essa quantidade de dano de volta a ele.</p><p>Quando você faz um descanso, limpe todas as fichas não gastas.</p>",
+        "baseAction": false,
+        "description": "",
         "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
         "actionType": "action",
+        "triggers": [],
+        "areas": [],
         "cost": [
           {
-            "key": "resource",
-            "itemId": "oUipGK84E2KjoKqh",
-            "value": 1,
             "scalable": true,
+            "key": "resource",
+            "value": 1,
             "step": 1,
+            "itemId": "oUipGK84E2KjoKqh",
             "consumeOnSuccess": false
           }
         ],
@@ -109,20 +119,34 @@
           "recovery": null,
           "consumeOnSuccess": false
         },
-        "effects": [],
         "target": {
           "type": "any",
           "amount": null
         },
-        "name": "Usar Fichas",
-        "img": "icons/commodities/gems/gem-faceted-diamond-blue.webp",
-        "range": "",
-        "baseAction": false,
-        "originItem": {
-          "type": "itemCollection"
+        "effects": [],
+        "roll": {
+          "type": "diceSet",
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "scale",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
         },
-        "triggers": [],
-        "areas": []
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Gastar Marcadores",
+        "range": "",
+        "img": "icons/magic/nature/root-vine-spiral-thorns-teal.webp"
       }
     },
     "resource": {

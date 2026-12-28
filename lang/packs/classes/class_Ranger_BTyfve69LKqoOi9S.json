@@ -4,11 +4,8 @@
   "_id": "BTyfve69LKqoOi9S",
   "img": "icons/weapons/bows/shortbow-recurve-yellow-blue.webp",
   "system": {
-    "description": "<p>Patrulheiros são caçadores altamente habilidosos que, apesar de suas capacidades marciais, raramente emprestam suas habilidades a um exército. Pelo domínio do corpo e por um profundo entendimento da natureza selvagem, patrulheiros se tornam estrategistas astutos, perseguindo suas presas com esperteza e paciência. Muitos patrulheiros rastreiam e lutam ao lado de um companheiro animal com quem forjaram um poderoso laço espiritual. Ao aprimorar suas habilidades na natureza, patrulheiros se tornam rastreadores especialistas, tão propensos a prender seus inimigos em uma armadilha quanto a atacá-los de frente.</p>",
-    "domains": [
-      "bone",
-      "sage"
-    ],
+    "description": "<p>Como patrulheiro, seus olhos aguçados e sua agilidade graciosa tornam você indispensável ao rastrear inimigos e transitar por áreas selvagens.</p>",
+    "domains": ["bone", "sage"],
     "classItems": [],
     "hitPoints": 6,
     "evasion": 12,

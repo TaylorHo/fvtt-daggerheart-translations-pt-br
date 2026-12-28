@@ -97,9 +97,7 @@
             "valueAlt": null,
             "includeBase": false,
             "direct": false,
-            "type": [
-              "physical"
-            ],
+            "type": ["physical"],
             "itemId": null
           },
           "resources": {}
@@ -107,7 +105,7 @@
         "_id": "XljvfpVuTZgMGviJ",
         "systemPath": "actions",
         "baseAction": false,
-        "description": "",
+        "description": "<p>Ao causar dano a um alvo a uma distância Muito Próxima, você pode gastar qualquer quantidade de marcadores para adicionar <strong>1d8</strong> à sua rolagem de dano para cada marcador gasto.</p>",
         "chatDisplay": true,
         "originItem": {
           "type": "itemCollection"
@@ -139,6 +137,68 @@
         "name": "Causar Dano",
         "range": "",
         "img": "icons/creatures/unholy/demon-fire-horned-clawed.webp"
+      },
+      "8WWs8Fhz0cBFHYRV": {
+        "type": "attack",
+        "damage": {
+          "main": null,
+          "resources": {}
+        },
+        "_id": "8WWs8Fhz0cBFHYRV",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "<p>Além disso, quando sofrer dano, você pode gastar qualquer quantidade de marcadores para reduzir o dano em <strong>1d8</strong> para cada marcador gasto.</p>",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "consumeOnSuccess": false,
+            "scalable": true,
+            "key": "resource",
+            "value": 1,
+            "step": 1,
+            "itemId": "MxgSUsmCxZkMp37U"
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": "diceSet",
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "scale",
+            "flatMultiplier": 1,
+            "dice": "d8",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Reduzir Dano",
+        "range": "",
+        "img": "icons/magic/defensive/barrier-shield-dome-pink.webp"
       }
     },
     "recallCost": 2,

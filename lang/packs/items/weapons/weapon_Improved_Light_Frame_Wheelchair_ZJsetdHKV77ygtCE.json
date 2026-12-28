@@ -5,7 +5,46 @@
   "img": "systems/daggerheart/assets/icons/documents/items/LightWheelchair.webp",
   "system": {
     "description": "",
-    "actions": {},
+    "actions": {
+      "ftxPWwtGVBTztB20": {
+        "type": "effect",
+        "chatDisplay": true,
+        "name": "Rápido",
+        "description": "Ao realizar um ataque, você pode marcar um Estresse para alcançar outro ser dentro do alcance.",
+        "img": "icons/skills/movement/arrow-upward-yellow.webp",
+        "cost": [
+          {
+            "key": "stress",
+            "value": 1,
+            "itemId": null,
+            "isTag": false,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "_id": "ftxPWwtGVBTztB20",
+        "effects": [],
+        "systemPath": "actions",
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "uses": {
+          "value": null,
+          "max": null,
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        }
+      }
+    },
     "tier": 2,
     "equipped": false,
     "secondary": false,
@@ -49,9 +88,7 @@
               "formula": ""
             }
           },
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "applyTo": "hitPoints",
           "resultBased": false,
           "valueAlt": {
@@ -114,10 +151,7 @@
       "quick": {
         "value": "quick",
         "effectIds": [],
-        "actionIds": [
-          "V1GupKWIUExrfrf9"
-        ],
-        "config": {}
+        "actionIds": ["ftxPWwtGVBTztB20"]
       }
     }
   },

@@ -57,9 +57,7 @@
               "formula": ""
             }
           },
-          "type": [
-            "magical"
-          ],
+          "type": ["magical"],
           "base": false,
           "applyTo": "hitPoints",
           "resultBased": false,
@@ -129,7 +127,13 @@
       "major": 0,
       "severe": 0
     },
-    "typeData": null
+    "typeData": null,
+    "tags": {
+      "guahalan": {
+        "label": "Guahalano",
+        "pool": 0
+      }
+    }
   },
   "items": [
     {
@@ -264,9 +268,7 @@
                 "valueAlt": null,
                 "includeBase": true,
                 "direct": false,
-                "type": [
-                  "magical"
-                ],
+                "type": ["magical"],
                 "groupAttack": "close",
                 "itemId": null
               },
@@ -364,9 +366,7 @@
                 "valueAlt": null,
                 "includeBase": false,
                 "direct": false,
-                "type": [
-                  "magical"
-                ],
+                "type": ["magical"],
                 "groupAttack": "",
                 "itemId": null
               },

@@ -177,7 +177,8 @@
                     "dice": "Tipo de Dado",
                     "flatMultiplier": "Multiplicador Fixo",
                     "multiplier": "Número de Dados",
-                    "threshold": "Limiar"
+                    "threshold": "Limiar",
+                    "custom": "Fórmula personalizada"
                 }
             },
             "Settings": {
@@ -366,7 +367,9 @@
                 "adversaryReactionRoll": {
                     "headerTitle": "Teste de Reação Adversária"
                 },
-                "stats": "Estatísticas"
+                "stats": "Estatísticas",
+                "adversaryPools": "Conjuntos",
+                "adversaryPoolsDisabled": "Os Conjuntos de Adversários só podem ser alterados a partir de um token na área de trabalho."
             },
             "Base": {
                 "CannotAddType": "Não é possível adicionar itens {itemType} a atores {actorType}.",
@@ -1073,8 +1076,7 @@
             },
             "ActionAutomationChoices": {
                 "never": "Nunca",
-                "showDialog": "Mostrar apenas caixa de diálogo",
-                "always": "Sempre"
+                "showDialog": "Abrir diálogo automaticamente"
             },
             "AdversaryTrait": {
                 "relentless": {
@@ -1709,7 +1711,8 @@
                 "dataCompare": "Comparação de dados",
                 "weaponRestriction": "Restrição de armas",
                 "actionType": "Tipo de ação",
-                "damageType": "Tipo de Dano"
+                "damageType": "Tipo de Dano",
+                "duality": "Dualidade"
             },
             "ConditionalWeaponRestrictionType": {
                 "sameWeapon": "Mesma Arma",
@@ -2960,6 +2963,41 @@
                         }
                     }
                 },
+                "bonus": {
+                    "name": "Bônus",
+                    "FIELDS": {
+                        "affects": {
+                            "label": "Afeta",
+                            "choices": {
+                                "roll": "Rolagem",
+                                "damage": "Dano",
+                                "healing": "Cura"
+                            }
+                        },
+                        "identifier": {
+                            "label": "Identificador"
+                        },
+                        "damageType": {
+                            "label": "Tipo de dano"
+                        }
+                    }
+                },
+                "bonusAdjustment": {
+                    "name": "Ajuste de bônus",
+                    "FIELDS": {
+                        "mode": {
+                            "label": "Modo"
+                        },
+                        "identifier": {
+                            "label": "Identificador"
+                        },
+                        "change": {
+                            "type": {
+                                "label": "Propriedade"
+                            }
+                        }
+                    }
+                },
                 "standardAttack": {
                     "name": "Ataque Padrão",
                     "FIELDS": {
@@ -2994,6 +3032,9 @@
                 },
                 "damageType": {
                     "damageType": "Tipo de Dano"
+                },
+                "duality": {
+                    "dualityType": "Resultado da Dualidade"
                 }
             },
             "Duration": {
@@ -3205,6 +3246,14 @@
             "Healing": {
                 "healingAmount": "Quantidade de Cura"
             },
+            "MarkVerbage": {
+                "fullClear": "Limpar {resource} totalmente",
+                "fullGain": "Ganhar o máximo de {resource}",
+                "clear": "Limpar {quantity} de {resource}",
+                "gain": "Ganhar {quantity} de {resource}",
+                "lose": "Perder {quantity} de {resource}",
+                "mark": "Marcar {quantity} de {resource}"
+            },
             "Modifier": {
                 "single": "Modificador",
                 "plural": "Modificadores"
@@ -3242,6 +3291,20 @@
                 "reaction": "Teste de Reação"
             },
             "Rules": {
+                "attack": {
+                    "damage": {
+                        "modifyDamageThresholds": {
+                            "major": {
+                                "label": "Modifica limiares de dano do alvo ao atacar: Maior",
+                                "hint": "O dano causado considera o limiar Maior do alvo como ajustado."
+                            },
+                            "severe": {
+                                "label": "Modificar limiares de dano do alvo ao atacar: Grave",
+                                "hint": "O dano causado considera o limiar Grave do alvo como ajustado."
+                            }
+                        }
+                    }
+                },
                 "conditionImmunities": {
                     "hidden": "Imunidade à condição: oculta",
                     "restrained": "Imunidade à Condição: Restrita",
@@ -3401,6 +3464,7 @@
             "damage": "Dano",
             "damageModifier": "Modificador de base",
             "damageRoll": "Rolagem de Dano",
+            "damageTakenMultiplier": "{damage}X o dano",
             "damageType": "Tipo de Dano",
             "description": "Descrição",
             "difficulty": "Dificuldade",
@@ -3516,6 +3580,10 @@
             "summon": {
                 "single": "Invocar",
                 "plural": "Convocações"
+            },
+            "tag": {
+                "single": "Tag",
+                "plural": "Tags"
             },
             "take": "Pegar",
             "Target": {
@@ -3758,7 +3826,12 @@
                 "activeWhenEvolved": "Ativo quando evoluído",
                 "evolutionFeature": "Recurso de evolução",
                 "evolutionLocked": "Os recursos com ação de evolução devem ser do tipo evolução",
-                "actorResources": "Recursos do ator"
+                "actorResources": "Recursos do ator",
+                "adversaryPools": "Conjuntos de Adversários",
+                "characterVariables": "Variáveis do personagem",
+                "characterVariablesTooltip": "Variáveis são valores definidos que são atribuídos a personagens e, em seguida, utilizados por outros recursos.",
+                "variableProperty": "Propriedade",
+                "variableInitialValue": "Valor inicial"
             },
             "Item": {
                 "FIELDS": {
@@ -3822,9 +3895,6 @@
                     },
                     "displayCountdownUI": {
                         "label": "Exibir interface de amostra"
-                    },
-                    "showGenericStatusEffects": {
-                        "label": "Mostrar Efeitos de Status do Foundry"
                     },
                     "showTokenDistance": {
                         "label": "Mostrar distância do token em destaque",
@@ -3972,14 +4042,6 @@
                         "save": {
                             "label": "Rolagem de Reação",
                             "hint": "Automação para testes de Reação. Os objetivos devem ser selecionados antes que uma ação seja tomada."
-                        },
-                        "damageApply": {
-                            "label": "Aplicação de Dano/Cura",
-                            "hint": "Aplique dano e cura automaticamente. Os alvos devem ser selecionados antes que uma ação seja tomada e a automação do Rolagem de Reação deve ser ativada. Ignora os direitos de acesso do jogador."
-                        },
-                        "effect": {
-                            "label": "Aplicação dos efeitos",
-                            "hint": "Aplicar efeitos automaticamente. As metas devem ser selecionadas antes que uma ação seja executada e a automação da Rolagem de Reação deve ser ativada. Ignora os direitos de acesso do jogador."
                         }
                     },
                     "triggers": {
@@ -4173,6 +4235,11 @@
                     "hint": "Aplicar regras variantes do sistema Daggerheart",
                     "name": "Regras Variantes",
                     "actionTokens": "Marcadores de Ação"
+                },
+                "ShowGenericStatusEffects": {
+                    "name": "Exibir efeitos de status do Foundry",
+                    "label": "Exibir efeitos de status do Foundry",
+                    "hint": "Adiciona os efeitos de estado genéricos do Foundry à seleção de efeitos de estado do token na tela."
                 },
                 "SpotlightRequestQueue": {
                     "name": "Fila de solicitação de ativação",

@@ -4,11 +4,8 @@
   "_id": "5ZnlJ5bEoyOTkUJv",
   "img": "icons/magic/holy/barrier-shield-winged-cross.webp",
   "system": {
-    "description": "<p>Serafins são lutadores e curandeiros divinos imbuídos de um propósito sagrado. Uma grande variedade de divindades existe nos reinos e, por isso, vários tipos de serafins são designados por esses deuses. Seu ethos tradicionalmente se alinha ao domínio ou aos objetivos de seu deus, como defender os fracos, exigir vingança, proteger uma terra ou artefato, ou sustentar uma fé em particular. Alguns serafins se aliam a um exército ou local, para grande satisfação de seus governantes, mas outros cruzados lutam em oposição às loucuras do Reino Mortal. É melhor ser aliado de um serafim do que seu inimigo, pois são inimigos aterrorizantes para aqueles que desafiam seu propósito.</p>",
-    "domains": [
-      "valor",
-      "splendor"
-    ],
+    "description": "<p>Como um serafim, você fez um voto a uma divindade que o ajuda a canalizar um poder arcano sagrado para manter seu grupo de pé.</p>",
+    "domains": ["valor", "splendor"],
     "classItems": [],
     "hitPoints": 7,
     "evasion": 9,

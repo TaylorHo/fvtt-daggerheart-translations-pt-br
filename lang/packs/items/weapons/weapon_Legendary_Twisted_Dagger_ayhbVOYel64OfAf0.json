@@ -50,9 +50,7 @@
       },
       "damage": {
         "main": {
-          "type": [
-            "physical"
-          ],
+          "type": ["physical"],
           "value": {
             "multiplier": "prof",
             "dice": "d8",
@@ -111,9 +109,70 @@
         }
       }
     },
-    "itemFeatures": {}
+    "itemFeatures": {
+      "piercing": {
+        "value": "piercing",
+        "effectIds": ["GO8iqrbZmjL1LyMi"],
+        "actionIds": []
+      }
+    }
   },
-  "effects": [],
+  "effects": [
+    {
+      "name": "Perfuração",
+      "description": "O dano causado com este arma causa uma penalidade de -2 no Limite de dano Maior do alvo.",
+      "img": "icons/skills/melee/strike-dagger-arcane-pink.webp",
+      "system": {
+        "conditionals": [
+          {
+            "type": "weaponRestriction",
+            "weaponType": "sameWeapon"
+          }
+        ],
+        "changes": [
+          {
+            "key": "system.rules.attack.damage.modifyDamageThresholds.major",
+            "type": "subtract",
+            "value": 2,
+            "phase": "initial"
+          },
+          {
+            "key": "system.rules.attack.damage.modifyDamageThresholds.severe",
+            "type": "subtract",
+            "value": 2,
+            "phase": "initial"
+          }
+        ],
+        "duration": {
+          "description": ""
+        },
+        "rangeDependence": null,
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "_id": "GO8iqrbZmjL1LyMi",
+      "type": "base",
+      "disabled": false,
+      "start": null,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null
+      },
+      "_key": "!items.effects!ayhbVOYel64OfAf0.GO8iqrbZmjL1LyMi"
+    }
+  ],
   "sort": 0,
   "flags": {},
   "_key": "!items!ayhbVOYel64OfAf0"

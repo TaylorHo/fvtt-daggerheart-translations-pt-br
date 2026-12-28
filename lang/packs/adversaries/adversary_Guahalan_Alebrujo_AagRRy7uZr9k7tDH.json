@@ -61,9 +61,7 @@
               "formula": ""
             }
           },
-          "type": [
-            "magical"
-          ],
+          "type": ["magical"],
           "base": false,
           "applyTo": "hitPoints",
           "resultBased": false,
@@ -140,7 +138,13 @@
     "disadvantageSources": [],
     "notes": "",
     "criticalThreshold": 20,
-    "typeData": null
+    "typeData": null,
+    "tags": {
+      "guahalan": {
+        "label": "Guahalano",
+        "pool": 0
+      }
+    }
   },
   "items": [
     {
@@ -573,9 +577,7 @@
                 "valueAlt": null,
                 "includeBase": true,
                 "direct": false,
-                "type": [
-                  "magical"
-                ],
+                "type": ["magical"],
                 "groupAttack": "",
                 "itemId": null
               },
@@ -658,9 +660,7 @@
                 "valueAlt": null,
                 "includeBase": true,
                 "direct": false,
-                "type": [
-                  "physical"
-                ],
+                "type": ["physical"],
                 "groupAttack": ""
               },
               "resources": {}

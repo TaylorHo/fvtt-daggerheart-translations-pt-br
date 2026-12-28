@@ -4,11 +4,8 @@
   "_id": "ZNwUTCyGCEcidZFv",
   "img": "icons/creatures/mammals/wolf-howl-moon-black.webp",
   "system": {
-    "description": "<p>Tornar-se um druida é mais que uma ocupação; é um chamado para aqueles que desejam aprender com a magia da natureza selvagem e protegê-la. Embora se possa subestimar um druida gentil que pratica o trabalho muitas vezes silencioso de cultivar a flora, druidas que canalizam as forças indomadas da natureza são aterrorizantes de se ver. Druidas cultivam suas habilidades em pequenos grupos, muitas vezes unidos por um ethos ou local específico, mas alguns preferem trabalhar sozinhos. Após anos de estudo e dedicação, druidas aprendem a se transformar em feras e a moldar a própria natureza.</p>",
-    "domains": [
-      "sage",
-      "arcana"
-    ],
+    "description": "<p>Como druida, você é uma força da natureza, preservando o equilíbrio entre a vida e a morte ao canalizar a própria natureza selvagem através de si.</p>",
+    "domains": ["sage", "arcana"],
     "classItems": [],
     "hitPoints": 6,
     "evasion": 10,

@@ -47,7 +47,7 @@
               "flatMultiplier": 1
             },
             "applyTo": "hitPoints",
-            "type": [],
+            "type": ["magical"],
             "base": false,
             "valueAlt": null,
             "includeBase": false,
@@ -141,9 +141,7 @@
       },
       "description": "<p>Temporariamente Vulnerável e brilhando intensamente até que essa condição seja limpa.</p>",
       "tint": "#ffffff",
-      "statuses": [
-        "vulnerable"
-      ],
+      "statuses": ["vulnerable"],
       "sort": 0,
       "flags": {},
       "_stats": {
