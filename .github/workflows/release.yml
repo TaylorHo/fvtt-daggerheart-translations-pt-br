@@ -1,0 +1,108 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+  issues: write
+
+env:
+  UPSTREAM: Foundryborne/daggerheart
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: Resolve versions
+        id: v
+        run: |
+          tag="${GITHUB_REF_NAME}"
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+
+          new=$(tr -d '[:space:]' < .upstream-version)
+          # Previous distinct value of .upstream-version in the file history
+          old=$(git log --format=%H -- .upstream-version | while read -r c; do
+                  v=$(git show "$c:.upstream-version" 2>/dev/null | tr -d '[:space:]')
+                  [ -n "$v" ] && [ "$v" != "$new" ] && { echo "$v"; break; }
+                done || true)
+          echo "new=$new" >> "$GITHUB_OUTPUT"
+          echo "old=$old" >> "$GITHUB_OUTPUT"
+
+          msg="Adicionadas traduções do sistema Daggerheart versão $new"
+          if [ -n "$old" ]; then
+            msg="$msg ([diff](https://github.com/$UPSTREAM/compare/$old...$new))"
+          fi
+          echo "$msg" > notes.md
+          cat notes.md
+
+      # Safeguard: the pushed tag is the source of truth. If module.json's
+      # "version" / "download" are not already in sync with the tag, they are
+      # overwritten here. This temporary (uncommitted) module.json is the one
+      # zipped, attached to the GitHub release and referenced by the manifest
+      # URL published to the Foundry package registry.
+      - name: Set version and download URL in module.json
+        run: |
+          jq --arg v "${{ steps.v.outputs.version }}" \
+             --arg d "https://github.com/${{ github.repository }}/releases/download/${{ steps.v.outputs.tag }}/module.zip" \
+             '.version = $v | .download = $d' module.json > module.tmp
+          mv module.tmp module.json
+
+      - name: Build package
+        run: |
+          sudo apt-get install -y zip >/dev/null
+          make zip
+
+      - name: Create GitHub release
+        run: |
+          gh release create "${{ steps.v.outputs.tag }}" module.json module.zip \
+            --title "${{ steps.v.outputs.tag }}" \
+            --notes-file notes.md
+
+      - name: Publish to Foundry package registry
+        env:
+          FOUNDRY_RELEASE_TOKEN: ${{ secrets.FOUNDRY_RELEASE_TOKEN }}
+        run: |
+          body=$(jq -n \
+            --arg id "$(jq -r .id module.json)" \
+            --arg version "${{ steps.v.outputs.version }}" \
+            --arg manifest "https://github.com/${{ github.repository }}/releases/download/${{ steps.v.outputs.tag }}/module.json" \
+            --arg notes "https://github.com/${{ github.repository }}/releases/tag/${{ steps.v.outputs.tag }}" \
+            --argjson compat "$(jq '.compatibility | {minimum, verified, maximum: (.maximum // "")}' module.json)" \
+            '{id: $id, release: {version: $version, manifest: $manifest, notes: $notes, compatibility: $compat}}')
+          status=$(curl -sS -o response.json -w '%{http_code}' \
+            -X POST "https://foundryvtt.com/_api/packages/release_version/" \
+            -H "Content-Type: application/json" \
+            -H "Authorization: $FOUNDRY_RELEASE_TOKEN" \
+            -d "$body")
+          cat response.json; echo
+          [ "$status" = "200" ]
+
+      # If this release covers the latest upstream version, close the
+      # "Upstream Daggerheart mudou: OLD -> NEW" issue opened by check-new-content.yml.
+      - name: Close upstream update issue
+        run: |
+          latest=$(gh api "repos/$UPSTREAM/releases/latest" --jq .tag_name)
+          new="${{ steps.v.outputs.new }}"
+          if [ "${latest#v}" != "${new#v}" ]; then
+            echo "Upstream latest ($latest) differs from translated version ($new); leaving issues open"
+            exit 0
+          fi
+          gh issue list --state open --label upstream-sync --json number,title \
+            --jq ".[] | select(.title | endswith(\"-> $new\") or endswith(\"-> v${new#v}\") or endswith(\"-> ${new#v}\")) | .number" |
+          while read -r n; do
+            gh issue close "$n" --reason completed \
+              --comment "Resolvido pela release ${{ steps.v.outputs.tag }} (Daggerheart $new)."
+          done
